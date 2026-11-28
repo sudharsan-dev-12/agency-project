@@ -9,7 +9,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-r from-gray-950 to-blue-600 text-white px-8 py-8 ">
+    <footer className="bg-linear-to-r from-gray-950 to-blue-600 text-white px-8 py-8 ">
 
       <div className="max-w-7xl mx-auto">
 
