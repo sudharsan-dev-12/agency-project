@@ -104,8 +104,9 @@ The project can be deployed using **Vercel**.
 
 **Sudharsan A**
 
-- GitHub: [Your GitHub Profile](https://github.com/)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+- GitHub: https://github.com/sudharsan-dev-12/agency-project.git
+- LinkedIn: https://www.linkedin.com/in/sudharsanarul/
+- Live: 
 
 ---
 
